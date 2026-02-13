@@ -407,19 +407,68 @@ UPDATE users SET role = 'ADMIN' WHERE email = 'admin@example.com';
 
 ```
 ecommerce-backend/
-├── src/main/java/com/ayush/ecommerce/
-│   ├── config/              # Security and app configuration
-│   ├── controller/          # REST API controllers
-│   ├── dto/                 # Data Transfer Objects
-│   ├── exception/           # Custom exceptions and handlers
-│   ├── model/              # Entity models (JPA)
-│   ├── repository/         # Data access layer
-│   ├── security/           # JWT and security components
-│   └── service/            # Business logic layer
-├── src/main/resources/
-│   └── application.properties
-└── pom.xml
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── ayush/
+│   │   │           └── ecommerce/
+│   │   │               ├── EcommerceBackendApplication.java
+│   │   │               ├── config/
+│   │   │               │   └── SecurityConfig.java
+│   │   │               ├── controller/
+│   │   │               │   ├── AuthController.java
+│   │   │               │   ├── CartController.java
+│   │   │               │   ├── OrderController.java
+│   │   │               │   └── ProductController.java
+│   │   │               ├── dto/
+│   │   │               │   ├── ApiResponse.java
+│   │   │               │   ├── AuthResponse.java
+│   │   │               │   ├── CartDTO.java 
+│   │   │               │   ├── CartItemDTO.java
+│   │   │               │   ├── LoginRequest.java
+│   │   │               │   ├── ProductDTO.java 
+│   │   │               │   └── RegisterRequest.java
+│   │   │               ├── exception/
+│   │   │               │   ├── GlobalExceptionHandler.java
+│   │   │               │   └── ResourceNotFoundException.java
+│   │   │               ├── model/
+│   │   │               │   ├── Cart.java 
+│   │   │               │   ├── CartItem.java 
+│   │   │               │   ├── Order.java
+│   │   │               │   ├── OrderItem.java 
+│   │   │               │   ├── Product.java 
+│   │   │               │   └── User.java 
+│   │   │               ├── repository/
+│   │   │               │   ├── CartItemRepository.java
+│   │   │               │   ├── CartRepository.java
+│   │   │               │   ├── OrderRepository.java
+│   │   │               │   ├── ProductRepository.java
+│   │   │               │   └── UserRepository.java
+│   │   │               ├── security/
+│   │   │               │   ├── CustomUserDetailsService.java
+│   │   │               │   ├── JwtAuthenticationFilter.java
+│   │   │               │   └── JwtUtil.java
+│   │   │               └── service/
+│   │   │                   ├── AuthService.java
+│   │   │                   ├── CartService.java 
+│   │   │                   ├── OrderService.java
+│   │   │                   └── ProductService.java
+│   │   └── resources/
+│   │       └── application.properties
+│   └── test/
+│       └── java/
+│           └── com/
+│               └── ayush/
+│                   └── ecommerce/
+├── .gitignore
+├── pom.xml
+├── Postman_Collection.json
+├── PROJECT_SUMMARY.md
+├── README.md
+└── SETUP_GUIDE.md
 ```
+
 
 ---
 
