@@ -525,9 +525,7 @@ ecommerce-backend/
 ---
 
 ## 🤝 Contributing
-
-This project is part of a portfolio demonstrating backend development skills with Spring Boot.
-
+Contributions are open!
 ---
 
 ## 📧 Contact
